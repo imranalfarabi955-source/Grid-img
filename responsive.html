@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>responsive design</title>
+</head>
+<style>
+    .container{
+        display: flex;
+        gap: 20px;
+    }
+    .box{
+        border: 2px solid black;
+        padding: 10px;
+        background-color: aquamarine;
+        border-radius: 10px;
+    }
+    .item{
+        width: 100px;
+        padding: 10px;
+        background-color: rgb(43, 226, 150);   
+    }
+    .box-container{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-top: 20px;
+    }
+    @media screen and (max-width:566px) {
+        .container{
+            flex-direction: column;
+            color: red;
+            background-color: yellow;
+        }
+        .item{
+            background-color: orange;
+            font-size: 25px;
+            border-radius: 10px;
+        }
+        .box{
+            font-size: 20px;
+            background-color: #ffbe18;
+        }   
+        
+    }
+</style>
+<body>
+    <h1>lets start responsive design</h1>
+    <div class="container">
+    <div class="box">
+        <h3>box-1</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis expedita similique dicta quia est quod id dolor ratione nam perspiciatis.</p>
+    </div>
+        <div class="box">
+        <h3>box-1</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis expedita similique dicta quia est quod id dolor ratione nam perspiciatis.</p>
+    </div>
+    </div>
+    <div class="box-container">
+    <div class="item" >box1</div>
+    <div class="item">box2</div>
+    <div class="item" >box3</div>
+    <div class="item">box4</div>
+    <div class="item">box5</div>
+    <div class="item">box6</div>
+    <div class="item">box7</div>
+    <div class="item">box8</div>
+    <div class="item">box9</div>
+    <div class="item">box10</div>
+    <div class="item">box11</div>
+    <div class="item">box12</div>
+    <div class="item">box13</div>
+    <div class="item">box14</div>
+    <div class="item">box15</div>
+    <div class="item">box16</div>
+    <div class="item">box17</div>
+    <div class="item">box18</div>
+    <div class="item">box19</div>
+    <div class="item">box20</div>
+    </div>
+</body>
